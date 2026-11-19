@@ -6,10 +6,10 @@ Root automation for build, native staging, skills checks, and npm publish suppor
 
 ```text
 scripts/
-  build-napi.ts      Build the Windows x64 N-API addon
-  stage-native.ts    Copy `.node` into packages/open-panel-win32-x64
   check-skills.ts    Validate agent skill front matter
 ```
+
+Native builds and staging are provided by the published `@wae/wae` CLI (`wae native build` / `wae native stage`), configured in `wae.config.ts`.
 
 ## npm placeholder (0.0.0)
 
